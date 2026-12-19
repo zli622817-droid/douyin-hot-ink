@@ -6,7 +6,7 @@
 
     <application
         android:allowBackup="true"
-        android:icon="@android:drawable/ic_menu_view"
+        android:icon="@mipmap/ic_launcher"
         android:label="抖音热点"
         android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"
         android:usesCleartextTraffic="true">
